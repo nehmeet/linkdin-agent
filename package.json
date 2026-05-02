@@ -1,0 +1,19 @@
+{
+  "name": "linkedin-agent",
+  "version": "1.0.0",
+  "description": "An automated, AI-powered agent designed strictly for zero blind posts and maximum LinkedIn engagement mapping custom RAG style memory directly against explicit `.li_at` cookie constraints.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

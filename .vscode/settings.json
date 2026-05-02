@@ -1,0 +1,1 @@
+{"files.exclude": {"**/.git": true, "**/node_modules": true, "**/venv": true, "**/dist": true, "**/.pytest_cache": true, "**/__pycache__": true}, "search.exclude": {"**/node_modules": true, "**/venv": true, "**/dist": true}, "eslint.workingDirectories": ["client", "server"], "python.analysis.exclude": ["**/venv", "**/node_modules"]}

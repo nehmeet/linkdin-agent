@@ -1,0 +1,27 @@
+# Application pycache boundaries dropping retired deployment paths
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.production
+
+# Databases and Indices
+*.db
+*.faiss
+*.pkl
+
+# MERN client/server dependencies
+node_modules/
+client/dist/
+server/node_modules/
+
+# OS and Logs
+.DS_Store
+*.log
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
